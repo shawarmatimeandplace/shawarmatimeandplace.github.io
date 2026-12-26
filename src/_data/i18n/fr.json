@@ -108,10 +108,11 @@
   },
 
   "hours": {
-    "mon": "Lundi – Mardi",
-    "wed": "Mercredi – Vendredi",
+    "mon": "Lundi – Jeudi",
+    "fri": "Vendredi",
     "sat": "Samedi",
-    "sun": "Dimanche"
+    "sun": "Dimanche",
+    "closed": "Fermé"
   },
 
   "badge": {

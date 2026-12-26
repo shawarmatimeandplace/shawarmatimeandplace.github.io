@@ -108,10 +108,11 @@
   },
 
   "hours": {
-    "mon": "Monday – Tuesday",
-    "wed": "Wednesday – Friday",
+    "mon": "Monday – Thursday",
+    "fri": "Friday",
     "sat": "Saturday",
-    "sun": "Sunday"
+    "sun": "Sunday",
+    "closed": "Closed"
   },
 
   "badge": {
